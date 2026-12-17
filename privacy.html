@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SayGo - 隐私政策 | Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --ink: #14161f;
+      --sub: #5b6070;
+      --accent: #5e3df5;
+      --border: rgba(20, 22, 31, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(20, 22, 31, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(94, 61, 245, 0.10);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    .meta { font-size: 14px; color: var(--sub); margin-bottom: 24px; }
+    h2 { font-size: 19px; margin: 28px 0 10px; }
+    p, li { font-size: 15px; color: #2b2f3c; }
+    ul { padding-left: 20px; }
+    .highlight {
+      background: #f2f9f6;
+      border-left: 4px solid #10a37f;
+      padding: 14px 16px;
+      border-radius: 10px;
+      margin: 18px 0;
+      font-size: 15px;
+    }
+    .nav {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+    .nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--sub);
+      margin-top: 28px;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">← 返回 SayGo 主页与技术支持</a>
+      <a href="./terms.html">使用条款与订阅说明</a>
+    </div>
+
+    <div class="card">
+      <span class="badge">SayGo 隐私政策 · Privacy Policy</span>
+      <h1>SayGo 隐私政策</h1>
+      <div class="meta">生效日期：2026年12月17日 · 开发者：Wang Liqun</div>
+
+      <div class="highlight">
+        <strong>核心承诺：</strong>SayGo 是一款 100% 本地离线运行的 iOS 中译英输入法。我们<strong>不收集、不存储、不上传</strong>您的任何打字内容、聊天记录、剪贴板内容、密码或个人身份信息。
+      </div>
+
+      <h2>1. 我们收集哪些数据？</h2>
+      <p><strong>我们不收集任何个人数据。</strong>SayGo 不包含任何第三方广告 SDK、行为统计 SDK 或远程日志上报服务。您的所有拼音输入、候选词计算与端侧 AI 翻译均完全在您的 iPhone 本地完成。</p>
+
+      <h2>2. 为什么键盘扩展会申请「允许完全访问」？</h2>
+      <p>iOS 系统安全机制规定，第三方键盘扩展需要用户手动开启「允许完全访问」后，系统才允许执行以下两项纯本地操作：</p>
+      <ul>
+        <li><strong>App Group 本地配置同步</strong>：在 SayGo 主应用与 SayGo 键盘之间同步您选择的 9 宫格 / 26 键布局、草稿状态及 Pro 解锁状态（数据仅保存在您设备的本地沙盒容器内）。</li>
+        <li><strong>调用苹果系统内置端侧离线翻译服务</strong>：允许键盘调用 iOS 系统内置的 <code>Translation</code> 端侧离线神经翻译框架。</li>
+      </ul>
+      <p>即使您不开启「允许完全访问」，您仍然可以正常使用 SayGo 的中英文打字与本地离线词典功能。</p>
+
+      <h2>3. 本地数据存储与清除</h2>
+      <p>为了提升打字体验，SayGo 会在您设备的本地 <code>UserDefaults</code>（App Group）中保存您的键盘布局偏好、常用词频与近期表情记录。这些数据绝不会离开您的设备；当您卸载 SayGo 时，系统会自动彻底清除全部本地数据。</p>
+
+      <h2>4. 内购与订阅支付</h2>
+      <p>SayGo 的应用内购买（月度会员与永久买断）完全通过 Apple 官方 StoreKit 与 App Store 结算系统处理。我们无法访问、也不存储您的银行卡号、账单地址或任何支付凭据。</p>
+
+      <h2>5. 儿童隐私</h2>
+      <p>SayGo 不会收集任何年龄段用户（包括 13 岁以下儿童）的个人信息。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请通过邮箱联系开发者：<a href="mailto:wlq2238712285three@gmail.com">wlq2238712285three@gmail.com</a>。</p>
+
+      <hr />
+
+      <span class="badge">English Summary</span>
+      <h1>Privacy Policy (English)</h1>
+      <p><strong>Zero Data Collection:</strong> SayGo is an offline Chinese-to-English iOS keyboard. All Pinyin input processing, local dictionary lookups, and on-device neural translations run strictly on your iPhone. We do not collect, log, sell, or transmit your keystrokes, messages, passwords, or personal information to any server.</p>
+      <p><strong>Why "Allow Full Access" Is Requested:</strong> iOS requires Full Access solely so the keyboard extension can share local preferences (9-key / 26-key layout, Pro unlock status) with the SayGo container app via App Groups and invoke Apple's built-in on-device <code>Translation</code> framework. SayGo contains no third-party analytics or ad SDKs.</p>
+      <p><strong>Contact:</strong> <a href="mailto:wlq2238712285three@gmail.com">wlq2238712285three@gmail.com</a></p>
+    </div>
+
+    <div class="footer">© 2026 SayGo · All Rights Reserved</div>
+  </div>
+</body>
+</html>
